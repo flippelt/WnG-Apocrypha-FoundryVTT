@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.IhtZHEUuS8lO4s08'
   species:
     name: Drukhari
-    id: Item.0cyPTEOhN6wKHMDz
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.0cyPTEOhN6wKHMDz
   faction:
     name: Drukhari
-    id: Item.VRUzzV9dcLPm19Mk
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.VRUzzV9dcLPm19Mk
   influence: 0
   cost: 48
   keywords:
@@ -47,7 +47,7 @@ system:
     weaponSkill: 3
   ability:
     name: Insensible to Pain
-    id: Item.dKDK4BAs175ZzfT7
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.dKDK4BAs175ZzfT7
   wargear:
     - - name: ''
         id: ''

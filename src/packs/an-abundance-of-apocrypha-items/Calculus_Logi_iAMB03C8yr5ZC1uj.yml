@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.qDdD0cGeEkLinApy'
   species:
     name: Human
-    id: Item.JjNQyUPELJb8CvL5
+    id: Compendium.wng-core.items.Item.JjNQyUPELJb8CvL5
   faction:
     name: Adeptus Mechanicus
-    id: Item.NEkaKMEm79MWGo8b
+    id: Compendium.wng-core.items.Item.NEkaKMEm79MWGo8b
   influence: 1
   cost: 44
   keywords:
@@ -47,18 +47,18 @@ system:
     weaponSkill: null
   ability:
     name: Infovore
-    id: Item.RHxoqOJP0dNSFs2m
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.RHxoqOJP0dNSFs2m
   wargear:
     - - name: ''
         id: ''
     - name: Calculus Logi Implant
-      id: Item.QxzWGAgSlRBLa3L7
+      id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.MRFMxRilqowga5ST
       type: item
       diff: {}
       index: 1
       groupId: tRLMW1M4AjDgd0Kc
     - name: Mechadendrite
-      id: Item.oCFca0vTYRuxndzP
+      id: Compendium.wng-core.items.Item.oCFca0vTYRuxndzP
       type: item
       diff: {}
       index: 2
@@ -74,13 +74,13 @@ system:
       index: 4
       groupId: HJq2ujr0957RUfZ4
     - name: Mesh Armour
-      id: Item.Gkvz8V1xP8wrBBk8
+      id: Compendium.wng-core.items.Item.Gkvz8V1xP8wrBBk8
       type: item
       diff: {}
       index: 5
       groupId: 6b8S6Nos5JHOEjUw
     - name: Laspistol
-      id: Item.STrmO2xhRZgClDSR
+      id: Compendium.wng-core.items.Item.STrmO2xhRZgClDSR
       type: item
       diff: {}
   groups:

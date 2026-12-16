@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.LecLuOn7myI2ufWf'
   species:
     name: Ork
-    id: Item.HkICqcWbRIsDHtMy
+    id: Compendium.wng-core.items.Item.HkICqcWbRIsDHtMy
   faction:
     name: Ork
-    id: Item.BkBpSmTLEsh1tqCG
+    id: Compendium.wng-core.items.Item.BkBpSmTLEsh1tqCG
   influence: 0
   cost: 48
   keywords:
@@ -45,36 +45,36 @@ system:
     weaponSkill: 2
   ability:
     name: Da Burny Dance
-    id: Item.9YflQgzI04L6PaN7
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.9YflQgzI04L6PaN7
   wargear:
     - - name: ''
         id: ''
     - name: Burna
-      id: Item.BfcIQcvK9NflPkUI
+      id: Compendium.wng-core.items.Item.BfcIQcvK9NflPkUI
       type: item
       diff: {}
       index: 1
       groupId: mScurE3wCvP0zmvG
     - name: Ork Flak
-      id: Item.YArm2VCihbVlLurI
+      id: Compendium.wng-core.items.Item.YArm2VCihbVlLurI
       type: item
       diff: {}
       index: 2
       groupId: QaHLSWYFj1qy6D98
     - name: Stikkbomb
-      id: Item.L7E0G56RBAn4Fmlv
+      id: Compendium.wng-core.items.Item.L7E0G56RBAn4Fmlv
       type: item
       diff: {}
       index: 3
       groupId: qmOqTm0RQpQqz2HZ
     - name: Stikkbomb
-      id: Item.L7E0G56RBAn4Fmlv
+      id: Compendium.wng-core.items.Item.L7E0G56RBAn4Fmlv
       type: item
       diff: {}
       index: 4
       groupId: KzjNFKvbZfRdYQDO
     - name: Stikkbomb
-      id: Item.L7E0G56RBAn4Fmlv
+      id: Compendium.wng-core.items.Item.L7E0G56RBAn4Fmlv
       type: item
       diff: {}
   groups:

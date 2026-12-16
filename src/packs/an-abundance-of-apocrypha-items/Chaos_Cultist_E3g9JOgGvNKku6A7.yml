@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.9nQOI9yKfKDNxryt'
   species:
     name: Human
-    id: Item.JjNQyUPELJb8CvL5
+    id: Compendium.wng-core.items.Item.JjNQyUPELJb8CvL5
   faction:
     name: Chaos
-    id: Item.oNSe7G9pJIHehwhI
+    id: Compendium.wng-core.items.Item.oNSe7G9pJIHehwhI
   influence: 0
   cost: 8
   keywords:
@@ -45,22 +45,22 @@ system:
     weaponSkill: null
   ability:
     name: The Enemy Within
-    id: Item.YRdgxzjNSb55HtIW
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.YRdgxzjNSb55HtIW
   wargear:
     - name: Autogun
-      id: Item.fQCOj3mVrhnIEOty
+      id: Compendium.wng-core.items.Item.fQCOj3mVrhnIEOty
       type: item
       diff: {}
       index: 0
       groupId: alb4IZcbboyZASHv
     - name: Stubber
-      id: Item.BpQ1EYnjQP61Edvp
+      id: Compendium.wng-core.items.Item.BpQ1EYnjQP61Edvp
       type: item
       diff: {}
       index: 1
       groupId: 6kgsmnsBEy3p2W1f
     - name: Industrial Bludgeon
-      id: Item.mw8BHTZftejjfcLn
+      id: Compendium.wng-core.items.Item.mw8BHTZftejjfcLn
       type: item
       diff: {}
       index: 2
@@ -71,7 +71,7 @@ system:
       index: 3
       groupId: 5m9ho56pY7AL23yv
     - name: Munitorum-Issue Mess Kit
-      id: Item.mOWPCO1mNXNKsGNa
+      id: Compendium.wng-core.items.Item.mOWPCO1mNXNKsGNa
       type: item
       diff: {}
       index: 4

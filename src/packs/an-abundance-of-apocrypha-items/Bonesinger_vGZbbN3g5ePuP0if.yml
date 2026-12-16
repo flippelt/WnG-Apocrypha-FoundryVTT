@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.fU9rtzAtjopoRMPI'
   species:
     name: Aeldari
-    id: Item.Ryyi27i160YZJWeP
+    id: Compendium.wng-core.items.Item.Ryyi27i160YZJWeP
   faction:
     name: Aeldari
-    id: Item.15adBmv177CaW1UF
+    id: Compendium.wng-core.items.Item.15adBmv177CaW1UF
   influence: 1
   cost: 72
   keywords:
@@ -47,24 +47,24 @@ system:
     weaponSkill: null
   ability:
     name: Path of the Shaper
-    id: Item.eTw4Be9ho2VIgMkT
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.eTw4Be9ho2VIgMkT
   wargear:
     - - name: ''
         id: ''
     - name: Rune Armour
-      id: Item.Uw7TmKSZfG0PFiKu
+      id: Compendium.wng-core.items.Item.Uw7TmKSZfG0PFiKu
       type: item
       diff: {}
       index: 1
       groupId: fruc7CEB65Ik9m71
     - name: Bonesinger Shard
-      id: Item.ZpcMcMduGreD2T02
+      id: Compendium.wng-core.items.Item.ZpcMcMduGreD2T02
       type: item
       diff: {}
       index: 2
       groupId: PFG7TL7szFB9v6Yl
     - name: Spirit Stone
-      id: Item.aIEl2xpESvkqyVEG
+      id: Compendium.wng-core.items.Item.aIEl2xpESvkqyVEG
       type: item
       diff: {}
   groups:

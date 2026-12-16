@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.nTIJNCgxEIzeJj5x'
   species:
     name: Drukhari
-    id: Item.0cyPTEOhN6wKHMDz
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.0cyPTEOhN6wKHMDz
   faction:
     name: Drukhari
-    id: Item.VRUzzV9dcLPm19Mk
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.VRUzzV9dcLPm19Mk
   influence: 0
   cost: 38
   keywords:
@@ -47,7 +47,7 @@ system:
     weaponSkill: null
   ability:
     name: Innate Cruelty
-    id: Item.zzhEqN7W4Ft58HcN
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.zzhEqN7W4Ft58HcN
   wargear:
     - - name: ''
         id: ''
@@ -62,7 +62,7 @@ system:
       index: 2
       groupId: rW7jvjGQbPWRfnRE
     - name: Mono Knife
-      id: Item.3X5FaaFcfNmaEod4
+      id: Compendium.wng-core.items.Item.3X5FaaFcfNmaEod4
       type: item
       diff: {}
   groups:

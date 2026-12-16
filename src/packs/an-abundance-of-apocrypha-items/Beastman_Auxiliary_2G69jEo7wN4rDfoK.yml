@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.F3pZitZY2feKlOFG'
   species:
     name: Beastman
-    id: Item.Pmkvgia9uKxhEOVk
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.Pmkvgia9uKxhEOVk
   faction:
     name: Astra Militarum
-    id: Item.F4PJBHBNdVqjl3sJ
+    id: Compendium.wng-core.items.Item.F4PJBHBNdVqjl3sJ
   influence: 0
   cost: 28
   keywords:
@@ -48,7 +48,7 @@ system:
     weaponSkill: 2
   ability:
     name: Bestial Zealotry
-    id: Item.gTa5Q9wmN1k4TOZJ
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.gTa5Q9wmN1k4TOZJ
   wargear:
     - - name: ''
         id: ''

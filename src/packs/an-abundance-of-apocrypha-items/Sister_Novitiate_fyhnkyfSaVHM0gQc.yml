@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.0pXrEhUGv1HmRjsq'
   species:
     name: Human
-    id: Item.JjNQyUPELJb8CvL5
+    id: Compendium.wng-core.items.Item.JjNQyUPELJb8CvL5
   faction:
     name: Adepta Sororitas
-    id: Item.oVPeTKFG3XJG7bKv
+    id: Compendium.wng-core.items.Item.oVPeTKFG3XJG7bKv
   influence: 0
   cost: 22
   keywords:
@@ -47,72 +47,72 @@ system:
     weaponSkill: 1
   ability:
     name: Impetuous Fervour
-    id: Item.xPZv5ZtIOug5Vg8h
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.xPZv5ZtIOug5Vg8h
   wargear:
     - - name: ''
         id: ''
     - name: Clothing
-      id: Item.vZp4dj9eXhFcVwOB
+      id: Compendium.wng-core.items.Item.vZp4dj9eXhFcVwOB
       type: item
       diff: {}
       index: 1
       groupId: nsgX0nGFB7IUGPgz
     - name: Carapace Armour
-      id: Item.yvO2qu3FjYOs368z
+      id: Compendium.wng-core.items.Item.yvO2qu3FjYOs368z
       type: item
       diff: {}
       index: 2
       groupId: uK9s7mCX7ArvYfFF
     - name: Autopistol
-      id: Item.JbTzZSQ0FZ4PIjdp
+      id: Compendium.wng-core.items.Item.JbTzZSQ0FZ4PIjdp
       type: item
       diff: {}
       index: 3
       groupId: gtiUiBTllFExyI0n
     - name: Chaplet Ecclesiasticus
-      id: Item.W028UmFNKkQrUBl6
+      id: Compendium.wng-core.items.Item.W028UmFNKkQrUBl6
       type: item
       diff: {}
       index: 4
       groupId: jScyEDOATxVFcV7E
     - name: Rule of the Sororitas
-      id: Item.YXTc35poOQsWeSgD
+      id: Compendium.wng-core.items.Item.YXTc35poOQsWeSgD
       type: item
       diff: {}
       index: 5
       groupId: RT8wYDn7svQ5dxQI
     - name: Frag Grenade
-      id: Item.oDG9YpSKSiSUFLIY
+      id: Compendium.wng-core.items.Item.oDG9YpSKSiSUFLIY
       type: item
       diff: {}
       index: 6
       groupId: pSYn1tkyJg0ZMvi6
     - name: Frag Grenade
-      id: Item.oDG9YpSKSiSUFLIY
+      id: Compendium.wng-core.items.Item.oDG9YpSKSiSUFLIY
       type: item
       diff: {}
       index: 7
       groupId: 1fPndhGcTNpjADmT
     - name: Krak Grenade
-      id: Item.SJ8UaYHEMtF71W1M
+      id: Compendium.wng-core.items.Item.SJ8UaYHEMtF71W1M
       type: item
       diff: {}
       index: 8
       groupId: 2F5iWbhH48yXfzlD
     - name: Krak Grenade
-      id: Item.SJ8UaYHEMtF71W1M
+      id: Compendium.wng-core.items.Item.SJ8UaYHEMtF71W1M
       type: item
       diff: {}
       index: 9
       groupId: c3gjhQv4TyN8hq2t
     - name: Autogun
-      id: Item.fQCOj3mVrhnIEOty
+      id: Compendium.wng-core.items.Item.fQCOj3mVrhnIEOty
       type: item
       diff: {}
       index: 10
       groupId: ihi5Nyp1fSM338Jz
     - name: Sword
-      id: Item.JlXH8xNwZcDgtfcn
+      id: Compendium.wng-core.items.Item.JlXH8xNwZcDgtfcn
       type: item
       diff: {}
   groups:

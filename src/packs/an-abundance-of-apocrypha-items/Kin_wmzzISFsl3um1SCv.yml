@@ -8,11 +8,11 @@ system:
   size: average
   journal: ''
   abilities:
-    - id: Item.1k7guRXuw7rBMn8n
+    - id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.1k7guRXuw7rBMn8n
       name: Shrouded Soul
-    - id: Item.C0WivDLs8Lzgprro
+    - id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.C0WivDLs8Lzgprro
       name: Kin-Bond
-    - id: Item.FGTKruTFChkcJ8zK
+    - id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.FGTKruTFChkcJ8zK
       name: Cloneskein
   attributes:
     strength: 4

@@ -58,7 +58,7 @@ system:
           initialization-folder: Upgrades
           sort: 0
         core:
-          sourceId: Item.zyVQUsE3ZI9PJ4pD
+          sourceId: Compendium.wng-core.items.Item.zyVQUsE3ZI9PJ4pD
       system:
         description: >-
           <p>A large drum of ammunition replacing the typical&nbsp;

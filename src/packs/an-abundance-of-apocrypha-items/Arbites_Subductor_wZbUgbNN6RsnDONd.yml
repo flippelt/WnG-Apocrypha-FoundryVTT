@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.BXQTOsfCnYnk6iFl'
   species:
     name: Human
-    id: Item.JjNQyUPELJb8CvL5
+    id: Compendium.wng-core.items.Item.JjNQyUPELJb8CvL5
   faction:
     name: Adeptus Arbites
-    id: Item.IokkMeiQ7h80grCb
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.IokkMeiQ7h80grCb
   influence: 1
   cost: 58
   keywords:
@@ -45,30 +45,30 @@ system:
     weaponSkill: 2
   ability:
     name: Inviolate Jurisdiction
-    id: Item.kCasjUfvXyL8FB51
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.kCasjUfvXyL8FB51
   wargear:
     - - name: ''
         id: ''
     - name: Arbites Carapace
-      id: Item.w91CCnurQoN2c7y8
+      id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.GlC8CChnYkuXUJ7o
       type: item
       diff: {}
       index: 1
       groupId: Kf3DnTIvb0nQvDgS
     - name: Supression Shield
-      id: Item.vYpZJk7cpV8BzMRf
+      id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.ZQsvGSvSvGIaAh89
       type: item
       diff: {}
       index: 2
       groupId: uUPpVbmeGRlQ65tn
     - name: Magnacles
-      id: Item.2h10MRjW86Odftu5
+      id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.Q6W1Qr97wqUXwBi9
       type: item
       diff: {}
       index: 3
       groupId: ilORzr4XQ786XnYn
     - name: Book of Judgement (Abridged)
-      id: Item.3QMA3RsCvnKipoE8
+      id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.qRC8vHhJWuKSvOrj
       type: item
       diff: {}
   groups:

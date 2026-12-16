@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.04Md9F5Ldj9ZMoMW'
   species:
     name: Aeldari
-    id: Item.Ryyi27i160YZJWeP
+    id: Compendium.wng-core.items.Item.Ryyi27i160YZJWeP
   faction:
     name: Aeldari
-    id: Item.15adBmv177CaW1UF
+    id: Compendium.wng-core.items.Item.15adBmv177CaW1UF
   influence: 0
   cost: 36
   keywords:
@@ -48,12 +48,12 @@ system:
     weaponSkill: 2
   ability:
     name: Reavers of the Void
-    id: Item.iMzYXSNB40Y2IA0c
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.iMzYXSNB40Y2IA0c
   wargear:
     - - name: ''
         id: ''
     - name: Corsair Armour
-      id: Item.ZYJP0UzR7t3nHqqs
+      id: Compendium.wng-core.items.Item.ZYJP0UzR7t3nHqqs
       type: item
       diff: {}
       index: 1
@@ -64,25 +64,25 @@ system:
       index: 2
       groupId: 2KTCTOfKXsbBEcvS
     - name: Mono Knife
-      id: Item.3X5FaaFcfNmaEod4
+      id: Compendium.wng-core.items.Item.3X5FaaFcfNmaEod4
       type: item
       diff: {}
       index: 3
       groupId: 3FOVwceBU8h3JfVs
     - name: Spirit Stone
-      id: Item.aIEl2xpESvkqyVEG
+      id: Compendium.wng-core.items.Item.aIEl2xpESvkqyVEG
       type: item
       diff: {}
       index: 4
       groupId: 7oCmNmCSM56ZyxQt
     - name: Shuriken Pistol
-      id: Item.ueTuXr4xkzevIL4X
+      id: Compendium.wng-core.items.Item.ueTuXr4xkzevIL4X
       type: item
       diff: {}
       index: 5
       groupId: g2ddtZT3nBQowHMf
     - name: Power Sword
-      id: Item.yGdYJq6FWVgYE7GA
+      id: Compendium.wng-core.items.Item.yGdYJq6FWVgYE7GA
       type: item
       diff: {}
   groups:

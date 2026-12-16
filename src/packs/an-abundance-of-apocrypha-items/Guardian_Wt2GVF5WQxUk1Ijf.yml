@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.HjDsjgb8Bf49M0Os'
   species:
     name: Aeldari
-    id: Item.Ryyi27i160YZJWeP
+    id: Compendium.wng-core.items.Item.Ryyi27i160YZJWeP
   faction:
     name: Aeldari
-    id: Item.15adBmv177CaW1UF
+    id: Compendium.wng-core.items.Item.15adBmv177CaW1UF
   influence: 0
   cost: 20
   keywords:
@@ -46,7 +46,7 @@ system:
     weaponSkill: null
   ability:
     name: Defenders
-    id: Item.4mSLwric9W4njgbq
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.4mSLwric9W4njgbq
   wargear:
     - - name: ''
         id: ''
@@ -56,19 +56,19 @@ system:
       index: 1
       groupId: PHzn2gwbidDVZrVN
     - name: Shuriken Catapult
-      id: Item.FgFdJfFR8gDq4LYi
+      id: Compendium.wng-core.items.Item.FgFdJfFR8gDq4LYi
       type: item
       diff: {}
       index: 2
       groupId: w8fqq5Ttf9D7e8Gc
     - name: Mono Knife
-      id: Item.3X5FaaFcfNmaEod4
+      id: Compendium.wng-core.items.Item.3X5FaaFcfNmaEod4
       type: item
       diff: {}
       index: 3
       groupId: tCac6kqBxJMj8ycf
     - name: Spirit Stone
-      id: Item.aIEl2xpESvkqyVEG
+      id: Compendium.wng-core.items.Item.aIEl2xpESvkqyVEG
       type: item
       diff: {}
   groups:

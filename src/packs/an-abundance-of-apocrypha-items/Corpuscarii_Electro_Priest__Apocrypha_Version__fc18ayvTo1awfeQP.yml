@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.7pYMHonhS2uZq1t2'
   species:
     name: Human
-    id: Item.JjNQyUPELJb8CvL5
+    id: Compendium.wng-core.items.Item.JjNQyUPELJb8CvL5
   faction:
     name: Adeptus Mechanicus
-    id: Item.NEkaKMEm79MWGo8b
+    id: Compendium.wng-core.items.Item.NEkaKMEm79MWGo8b
   influence: 1
   cost: 46
   keywords:
@@ -47,30 +47,30 @@ system:
     weaponSkill: 1
   ability:
     name: Voltaic Fanaticism
-    id: Item.srhFDa3od1HwPX8a
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.srhFDa3od1HwPX8a
   wargear:
     - - name: ''
         id: ''
     - name: Luminen Capacitor
-      id: Item.AXyCjpNeh25NRb7x
+      id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.wxDBQysoHwoweKXp
       type: item
       diff: {}
       index: 1
       groupId: k2NDEfKIi28T6Peh
     - name: Electrostatic Gauntlets
-      id: Item.6bqV6HRbsxMNu2pl
+      id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.6bqV6HRbsxMNu2pl
       type: item
       diff: {}
       index: 2
       groupId: 5QCaC4uhTEDrMxjq
     - name: Electrostatic Gauntlets (Melee)
-      id: Item.WOPEbKg4r63ucuBD
+      id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.WOPEbKg4r63ucuBD
       type: item
       diff: {}
       index: 3
       groupId: f0h8IkgsOmQub8gl
     - name: Voltagheist Field Generator
-      id: Item.iimxJjVgtu44fLlP
+      id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.yS1RHxcGK6fMQFcF
       type: item
       diff: {}
       index: 4
