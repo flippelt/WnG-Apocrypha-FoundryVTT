@@ -8,11 +8,11 @@ system:
   size: average
   journal: ''
   abilities:
-    - id: Item.CRI4fVXlQ4Oh8xbK
+    - id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.CRI4fVXlQ4Oh8xbK
       name: Mutant
-    - id: Item.ecbnIaLUqighLGys
+    - id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.ecbnIaLUqighLGys
       name: Warp Eye
-    - id: Item.Onh9Az4GX07rlgr1
+    - id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.Onh9Az4GX07rlgr1
       name: Hereditary Mutations
   attributes:
     strength: null

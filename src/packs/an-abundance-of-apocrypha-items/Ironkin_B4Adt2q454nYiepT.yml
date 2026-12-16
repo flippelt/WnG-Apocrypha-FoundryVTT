@@ -8,11 +8,11 @@ system:
   size: average
   journal: ''
   abilities:
-    - id: Item.qQuPl0w6DI1XkkXV
+    - id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.qQuPl0w6DI1XkkXV
       name: Cerebral Unit
-    - id: Item.zQ6wvtXIhIuVRPIt
+    - id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.zQ6wvtXIhIuVRPIt
       name: Synthetic Emotion
-    - id: Item.U0zxcbSU3W44dGQr
+    - id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.U0zxcbSU3W44dGQr
       name: Machine
   attributes:
     strength: 4

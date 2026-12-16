@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.ZPXVjIyuBMujGEO5'
   species:
     name: Drukhari
-    id: Item.0cyPTEOhN6wKHMDz
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.0cyPTEOhN6wKHMDz
   faction:
     name: Drukhari
-    id: Item.VRUzzV9dcLPm19Mk
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.VRUzzV9dcLPm19Mk
   influence: 0
   cost: 52
   keywords:
@@ -47,24 +47,24 @@ system:
     weaponSkill: 2
   ability:
     name: Hekatarii Prowess
-    id: Item.0jii6ShGfl0Lzpxx
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.0jii6ShGfl0Lzpxx
   wargear:
     - - name: ''
         id: ''
     - name: Plasma Grenade
-      id: Item.IKeDfOaiJOeHPpK7
+      id: Compendium.wng-core.items.Item.IKeDfOaiJOeHPpK7
       type: item
       diff: {}
       index: 1
       groupId: TYoQ6Ky7JQWuWB9O
     - name: Plasma Grenade
-      id: Item.IKeDfOaiJOeHPpK7
+      id: Compendium.wng-core.items.Item.IKeDfOaiJOeHPpK7
       type: item
       diff: {}
       index: 2
       groupId: RwS6pguniullgRXa
     - name: Plasma Grenade
-      id: Item.IKeDfOaiJOeHPpK7
+      id: Compendium.wng-core.items.Item.IKeDfOaiJOeHPpK7
       type: item
       diff: {}
   groups:

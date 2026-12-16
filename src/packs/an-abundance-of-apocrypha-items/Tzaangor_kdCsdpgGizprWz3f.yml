@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.RvpcFm6N8UAgMXbz'
   species:
     name: Beastman
-    id: Item.Pmkvgia9uKxhEOVk
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.Pmkvgia9uKxhEOVk
   faction:
     name: Chaos
-    id: Item.oNSe7G9pJIHehwhI
+    id: Compendium.wng-core.items.Item.oNSe7G9pJIHehwhI
   influence: 1
   cost: 38
   keywords:
@@ -47,30 +47,30 @@ system:
     weaponSkill: 2
   ability:
     name: Aura of Change
-    id: Item.oHxZa40iFbhla53M
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.oHxZa40iFbhla53M
   wargear:
     - - name: ''
         id: ''
     - name: Sword
-      id: Item.JlXH8xNwZcDgtfcn
+      id: Compendium.wng-core.items.Item.JlXH8xNwZcDgtfcn
       type: item
       diff: {}
       index: 1
       groupId: gssYBusnc2cxLic0
     - name: Sword
-      id: Item.JlXH8xNwZcDgtfcn
+      id: Compendium.wng-core.items.Item.JlXH8xNwZcDgtfcn
       type: item
       diff: {}
       index: 2
       groupId: Zgb2tbyOad3hWYtE
     - name: Chainsword
-      id: Item.rgcz2ZC60MEM8mao
+      id: Compendium.wng-core.items.Item.rgcz2ZC60MEM8mao
       type: item
       diff: {}
       index: 3
       groupId: oRxCwtjmYjvzgj4N
     - name: Autopistol
-      id: Item.JbTzZSQ0FZ4PIjdp
+      id: Compendium.wng-core.items.Item.JbTzZSQ0FZ4PIjdp
       type: item
       diff: {}
   groups:

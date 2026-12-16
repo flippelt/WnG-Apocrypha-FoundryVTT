@@ -60,7 +60,7 @@ system:
           initialization-folder: Upgrades
           sort: 0
         core:
-          sourceId: Item.j1mPgu7Yvx8rsK8a
+          sourceId: Compendium.wng-core.items.Item.j1mPgu7Yvx8rsK8a
       system:
         description: >-
           <p>Preysense sights utilise precision thermal optics, allowing the

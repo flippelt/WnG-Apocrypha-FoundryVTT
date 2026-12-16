@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.7XARfk0jU3VNTlc8'
   species:
     name: Human
-    id: Item.JjNQyUPELJb8CvL5
+    id: Compendium.wng-core.items.Item.JjNQyUPELJb8CvL5
   faction:
     name: The Inquisition
-    id: Item.ox4kbeKwe9jd5MbL
+    id: Compendium.wng-core.items.Item.ox4kbeKwe9jd5MbL
   influence: 2
   cost: 99
   keywords:
@@ -46,54 +46,54 @@ system:
     weaponSkill: 1
   ability:
     name: Morbid Expertise
-    id: Item.wPpQP9z6rsuUuQux
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.wPpQP9z6rsuUuQux
   wargear:
     - - name: ''
         id: ''
     - name: Mono Knife
-      id: Item.3X5FaaFcfNmaEod4
+      id: Compendium.wng-core.items.Item.3X5FaaFcfNmaEod4
       type: item
       diff: {}
       index: 1
       groupId: kA4jkMtXTVV00j7Y
     - name: Needle Pistol
-      id: Item.8Ms9swxyPUJJeh7C
+      id: Compendium.wng-core.items.Item.8Ms9swxyPUJJeh7C
       type: item
       diff: {}
       index: 2
       groupId: sU7GRrqydo8kY6yi
     - name: Bodyglove
-      id: Item.alCEdr91k6ttGBw9
+      id: Compendium.wng-core.items.Item.alCEdr91k6ttGBw9
       type: item
       diff: {}
       index: 3
       groupId: 9GyBP83pA94PUet8
     - name: Diagnostor
-      id: Item.eVKhnZo0ekm7DobY
+      id: Compendium.wng-core.items.Item.eVKhnZo0ekm7DobY
       type: item
       diff: {}
       index: 4
       groupId: 0gCZHbetwe3l0a5l
     - name: Chirurgeon’s Tools
-      id: Item.zAGF6bxtsk4sbyao
+      id: Compendium.wng-core.items.Item.zAGF6bxtsk4sbyao
       type: item
       diff: {}
       index: 5
       groupId: 8GxQKizj3vvlO6Uf
     - name: Stimm
-      id: Item.513qP2VR5xzozMSY
+      id: Compendium.wng-core.items.Item.513qP2VR5xzozMSY
       type: item
       diff: {}
       index: 6
       groupId: 8ZvAk094CyKsTYaI
     - name: Stimm
-      id: Item.513qP2VR5xzozMSY
+      id: Compendium.wng-core.items.Item.513qP2VR5xzozMSY
       type: item
       diff: {}
       index: 7
       groupId: uKocASt1iDdNDvKM
     - name: Stimm
-      id: Item.513qP2VR5xzozMSY
+      id: Compendium.wng-core.items.Item.513qP2VR5xzozMSY
       type: item
       diff: {}
   groups:

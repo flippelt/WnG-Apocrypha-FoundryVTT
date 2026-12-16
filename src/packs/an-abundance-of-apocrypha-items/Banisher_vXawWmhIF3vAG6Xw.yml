@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.74gQfYmenf3DH5Uw'
   species:
     name: Human
-    id: Item.JjNQyUPELJb8CvL5
+    id: Compendium.wng-core.items.Item.JjNQyUPELJb8CvL5
   faction:
     name: Adeptus Ministorum
-    id: Item.ii74Pd1lAMuiG57x
+    id: Compendium.wng-core.items.Item.ii74Pd1lAMuiG57x
   influence: 2
   cost: 50
   keywords:
@@ -48,10 +48,10 @@ system:
     weaponSkill: null
   ability:
     name: Litany of Purity
-    id: Item.U3jyFFquO728rt3m
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.U3jyFFquO728rt3m
   wargear:
     - name: Flamer
-      id: Item.telJRS8B2dxA7ILp
+      id: Compendium.wng-core.items.Item.telJRS8B2dxA7ILp
       type: item
       diff: {}
       index: 0
@@ -64,25 +64,25 @@ system:
       index: 1
       groupId: aZzVGbVAW5SkTfhc
     - name: Rosarius
-      id: Item.hTdCHo9SWzaZPxXh
+      id: Compendium.wng-core.items.Item.hTdCHo9SWzaZPxXh
       type: item
       diff: {}
       index: 2
       groupId: cdFwNmDMbWPKZzCv
     - name: Missionary Kit
-      id: Item.ykJiMSVm8muqdrHp
+      id: Compendium.wng-core.items.Item.ykJiMSVm8muqdrHp
       type: item
       diff: {}
       index: 3
       groupId: jg2GeaNoQ9KAkB7V
     - name: Symbol of Authority
-      id: Item.jJVaniinuX8Hjh08
+      id: Compendium.wng-core.items.Item.jJVaniinuX8Hjh08
       type: item
       diff: {}
       index: 4
       groupId: Eam6MfFH8PdGJKL3
     - name: Knife
-      id: Item.drUoIw7l4vPyI9Zm
+      id: Compendium.wng-core.items.Item.drUoIw7l4vPyI9Zm
       type: item
       diff: {}
       index: 5

@@ -8,11 +8,11 @@ system:
   size: average
   journal: ''
   abilities:
-    - id: Item.Ht77PNKyF7cWPnTg
+    - id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.Ht77PNKyF7cWPnTg
       name: Undead
-    - id: Item.yRNh4jt7vICpT68q
+    - id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.yRNh4jt7vICpT68q
       name: Wraithbone Form
-    - id: Item.dJRLv7tL8X6i6HGJ
+    - id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.dJRLv7tL8X6i6HGJ
       name: Wraithsight
   attributes:
     strength: 4

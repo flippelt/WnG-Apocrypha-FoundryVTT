@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.nAD46aQJXWBP32pb'
   species:
     name: Beastman
-    id: Item.Pmkvgia9uKxhEOVk
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.Pmkvgia9uKxhEOVk
   faction:
     name: Chaos
-    id: Item.oNSe7G9pJIHehwhI
+    id: Compendium.wng-core.items.Item.oNSe7G9pJIHehwhI
   influence: 1
   cost: 38
   keywords:
@@ -47,24 +47,24 @@ system:
     weaponSkill: 2
   ability:
     name: Distracting Musk
-    id: Item.6QN6CZT5gUpkGT5q
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.6QN6CZT5gUpkGT5q
   wargear:
     - - name: ''
         id: ''
     - name: Mesh Armour
-      id: Item.Gkvz8V1xP8wrBBk8
+      id: Compendium.wng-core.items.Item.Gkvz8V1xP8wrBBk8
       type: item
       diff: {}
       index: 1
       groupId: CmZF30ohqD6wS0EW
     - name: Sword
-      id: Item.JlXH8xNwZcDgtfcn
+      id: Compendium.wng-core.items.Item.JlXH8xNwZcDgtfcn
       type: item
       diff: {}
       index: 2
       groupId: QmwwYyz7rmte9gF5
     - name: Sword
-      id: Item.JlXH8xNwZcDgtfcn
+      id: Compendium.wng-core.items.Item.JlXH8xNwZcDgtfcn
       type: item
       diff: {}
   groups:

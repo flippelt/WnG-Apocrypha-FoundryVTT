@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.011lFKWXFbfmnCMi'
   species:
     name: Human
-    id: Item.JjNQyUPELJb8CvL5
+    id: Compendium.wng-core.items.Item.JjNQyUPELJb8CvL5
   faction:
     name: Adeptus Astra Telepathica
-    id: Item.0S2DAp9Gyrgk4gSV
+    id: Compendium.wng-core.items.Item.0S2DAp9Gyrgk4gSV
   influence: 0
   cost: 80
   keywords:
@@ -45,30 +45,30 @@ system:
     weaponSkill: 2
   ability:
     name: Witch-Guard
-    id: Item.Sv1przQQYmW5EYHd
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.Sv1przQQYmW5EYHd
   wargear:
     - - name: ''
         id: ''
     - name: Lasgun
-      id: Item.fPgdC7ur85iRGKgh
+      id: Compendium.wng-core.items.Item.fPgdC7ur85iRGKgh
       type: item
       diff: {}
       index: 1
       groupId: Nthpz5ieZi1uAGoT
     - name: Shock Maul
-      id: Item.wSJOv4Sre6LbqbBF
+      id: Compendium.wng-core.items.Item.wSJOv4Sre6LbqbBF
       type: item
       diff: {}
       index: 2
       groupId: Xw4QTyOSiYauyHnI
     - name: Flak Armour
-      id: Item.fLx8DzWDgWDZIMSK
+      id: Compendium.wng-core.items.Item.fLx8DzWDgWDZIMSK
       type: item
       diff: {}
       index: 3
       groupId: 61cKXjMeivM8HOPo
     - name: Hexagrammic Wards
-      id: Item.djY9xnFJIXXZ76hP
+      id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.lRDMc1xrJh8odBtn
       type: item
       diff: {}
       index: 4
@@ -89,13 +89,13 @@ system:
       index: 7
       groupId: Nf9H7b5e9yCcCA3Q
     - name: Ration Packs
-      id: Item.vsjZCbjBNivbeUhk
+      id: Compendium.wng-core.items.Item.vsjZCbjBNivbeUhk
       type: item
       diff: {}
       index: 8
       groupId: hCEnenTMUvaKFaa2
     - name: Ration Packs
-      id: Item.vsjZCbjBNivbeUhk
+      id: Compendium.wng-core.items.Item.vsjZCbjBNivbeUhk
       type: item
       diff: {}
   groups:

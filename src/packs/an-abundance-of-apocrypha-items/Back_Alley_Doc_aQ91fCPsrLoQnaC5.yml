@@ -7,10 +7,10 @@ system:
   journal: 'Compendium.wng-apocrypha.an-abundance-of-apocrypha-journals.JournalEntry.joe05cYkSuYsyqZD'
   species:
     name: Human
-    id: Item.JjNQyUPELJb8CvL5
+    id: Compendium.wng-core.items.Item.JjNQyUPELJb8CvL5
   faction:
     name: Scum
-    id: Item.dWSMwqasmuimti6p
+    id: Compendium.wng-core.items.Item.dWSMwqasmuimti6p
   influence: 1
   cost: 14
   keywords:
@@ -44,46 +44,46 @@ system:
     weaponSkill: null
   ability:
     name: Improvised Healing
-    id: Item.wl9f1QLuHc5jNocU
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.wl9f1QLuHc5jNocU
   wargear:
     - name: Mono Knife
-      id: Item.3X5FaaFcfNmaEod4
+      id: Compendium.wng-core.items.Item.3X5FaaFcfNmaEod4
       type: item
       diff: {}
       index: 0
       groupId: vwKsKoiFwthJQn5I
     - name: Stubber
-      id: Item.BpQ1EYnjQP61Edvp
+      id: Compendium.wng-core.items.Item.BpQ1EYnjQP61Edvp
       type: item
       diff: {}
       index: 1
       groupId: rPsSNsw0aGm7lc0h
     - name: Laspistol
-      id: Item.STrmO2xhRZgClDSR
+      id: Compendium.wng-core.items.Item.STrmO2xhRZgClDSR
       type: item
       diff: {}
       index: 2
       groupId: tQwAMRgMkEq8krT3
     - name: Medikit
-      id: Item.mSS6bpYoQb4KilrW
+      id: Compendium.wng-core.items.Item.mSS6bpYoQb4KilrW
       type: item
       diff: {}
       index: 3
       groupId: TcPUfupDGgbBXZbd
     - name: Stimm
-      id: Item.513qP2VR5xzozMSY
+      id: Compendium.wng-core.items.Item.513qP2VR5xzozMSY
       type: item
       diff: {}
       index: 4
       groupId: rhUcMvhBgB7YhsNA
     - name: Stimm
-      id: Item.513qP2VR5xzozMSY
+      id: Compendium.wng-core.items.Item.513qP2VR5xzozMSY
       type: item
       diff: {}
       index: 5
       groupId: S4yj3nktTxCD3a7J
     - name: Stimm
-      id: Item.513qP2VR5xzozMSY
+      id: Compendium.wng-core.items.Item.513qP2VR5xzozMSY
       type: item
       diff: {}
   groups:

@@ -7,10 +7,10 @@ system:
   journal: ''
   species:
     name: Aeldari
-    id: Item.Ryyi27i160YZJWeP
+    id: Compendium.wng-core.items.Item.Ryyi27i160YZJWeP
   faction:
     name: Aeldari
-    id: Item.15adBmv177CaW1UF
+    id: Compendium.wng-core.items.Item.15adBmv177CaW1UF
   influence: 0
   cost: 20
   keywords:
@@ -46,7 +46,7 @@ system:
     weaponSkill: null
   ability:
     name: Stormblades
-    id: Item.0XTuSGgySWfVVvCd
+    id: Compendium.wng-apocrypha.an-abundance-of-apocrypha-items.Item.0XTuSGgySWfVVvCd
   wargear:
     - type: generic
       name: Eldar Mesh Armour
@@ -54,31 +54,31 @@ system:
       index: 0
       groupId: aGEdOOrsYvFaAUiA
     - name: Spirit Stone
-      id: Item.aIEl2xpESvkqyVEG
+      id: Compendium.wng-core.items.Item.aIEl2xpESvkqyVEG
       type: item
       diff: {}
       index: 1
       groupId: FQgeSKRwCRo6E7bC
     - name: Shuriken Pistol
-      id: Item.ueTuXr4xkzevIL4X
+      id: Compendium.wng-core.items.Item.ueTuXr4xkzevIL4X
       type: item
       diff: {}
       index: 2
       groupId: csyCDZOdoppJ1fvv
     - name: Plasma Grenade
-      id: Item.IKeDfOaiJOeHPpK7
+      id: Compendium.wng-core.items.Item.IKeDfOaiJOeHPpK7
       type: item
       diff: {}
       index: 3
       groupId: JTfcPmhLtAqmyJwF
     - name: Plasma Grenade
-      id: Item.IKeDfOaiJOeHPpK7
+      id: Compendium.wng-core.items.Item.IKeDfOaiJOeHPpK7
       type: item
       diff: {}
       index: 4
       groupId: 9jfuauAnSc6va0mI
     - name: Plasma Grenade
-      id: Item.IKeDfOaiJOeHPpK7
+      id: Compendium.wng-core.items.Item.IKeDfOaiJOeHPpK7
       type: item
       diff: {}
       index: 5
